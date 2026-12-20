@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "basehunter",
+  "version": "${version}",
+  "name": "BaseHunter",
+  "description": "Meteor Client addon that flags likely player bases, farms and stashes.",
+  "authors": ["You"],
+  "environment": "client",
+  "entrypoints": {
+    "meteor": ["com.basehunter.addon.BaseHunterAddon"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "meteor-client": "*"
+  }
+}
